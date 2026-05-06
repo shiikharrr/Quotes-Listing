@@ -17,4 +17,7 @@ This project is a quotes listing interface built using HTML, Tailwind CSS, and J
 https://api.freeapi.app/api/v1/public/quotes
 
 ## Live Demo
-(Add your GitHub Pages link here)
+https://shiikharrr.github.io/Quotes-Listing/
+
+## Author
+Shikhar Gupta
